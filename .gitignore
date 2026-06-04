@@ -1,0 +1,49 @@
+# Environment & secrets
+.env
+*.env
+
+# Burp CA certificate (generate your own from Burp > Proxy > Import/Export CA)
+burpcert
+burpcert.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# LangGraph runtime state
+.langgraph_api/
+pentest.db
+
+# Playwright MCP session logs
+.playwright-mcp/
+
+# Generated pentest findings (run output, not source)
+findings/
+
+# Burp project files
+*.burp
+burp-history-*.json
+
+# LangSmith / tracing
+langsmith_traces/
+
+# IDE / tooling
+.cursor/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

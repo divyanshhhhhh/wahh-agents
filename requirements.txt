@@ -1,0 +1,29 @@
+# Core LangGraph + LangChain
+langgraph>=0.2.60
+langgraph-checkpoint-sqlite>=2.0.1
+langgraph-cli[inmem]>=0.1.55
+langchain>=0.3.7
+langchain-core>=0.3.15
+langchain-openai>=0.2.8
+langchain-community>=0.3.5
+
+# MCP client + adapters (Burp MCP + Playwright MCP)
+langchain-mcp-adapters>=0.0.5
+mcp>=1.0.0
+
+# HTTP + parsing
+httpx>=0.27.2
+httpx[http2]
+beautifulsoup4>=4.12.3
+
+# Security helpers
+pyjwt>=2.9.0
+cryptography>=43.0.0
+
+# Config + utilities
+python-dotenv>=1.0.1
+pydantic>=2.9.0
+rich>=13.9.0
+
+# Persistence (SqliteSaver)
+aiosqlite>=0.20.0

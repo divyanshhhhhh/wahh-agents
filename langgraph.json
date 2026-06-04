@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "wahh_pentest": "wahh_agents.graph:app"
+  },
+  "env": ".env",
+  "python_version": "3.12"
+}

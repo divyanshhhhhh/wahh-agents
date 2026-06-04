@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wahh-agents"
+version = "0.1.0"
+description = "LangGraph ReAct pipeline implementing WAHH Chapter 21 methodology vs OWASP Juice Shop"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
